@@ -4,7 +4,7 @@ This project is a real-time object detection and tracking system built using the
 
 ---
 
-## 🚀 Features
+## 🚀 Features 
 
 - ✅ YOLOv8 Model Variant Selection (`n`, `s`, `m`, `l`, `x`)
 - ✅ Webcam, video file, and image input support
